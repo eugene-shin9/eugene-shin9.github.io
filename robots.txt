@@ -1,0 +1,32 @@
+# 검색엔진: 페이지에 들어 있는 noindex(검색 제외) 표시를 읽을 수 있게만 허용
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Yeti
+User-agent: Daum
+User-agent: DuckDuckBot
+Disallow:
+
+# AI 학습·AI 검색 수집기: 전부 거부
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: FacebookBot
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: ia_archiver
+Disallow: /
+
+# 그 밖의 모든 수집기: 거부
+User-agent: *
+Disallow: /
